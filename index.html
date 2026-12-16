@@ -779,5 +779,24 @@
     petalField.appendChild(p);
   }
 </script>
+<script>
+  // Bloom & Bow social profiles
+  (() => {
+    const tiktok = 'https://www.tiktok.com/@shopbloomandbow';
+    const social = document.querySelector('.insta .wrap');
+    const actions = document.createElement('div');
+    actions.style.cssText = 'display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-top:1.4rem';
+    const makeLink = (href, label, className) => {
+      const a = document.createElement('a');
+      a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      a.textContent = label; a.className = className;
+      return a;
+    };
+    actions.append(makeLink(tiktok, 'TikTok · @shopbloomandbow', 'btn ghost small'));
+    actions.append(makeLink('https://www.instagram.com/stories/highlights/18113533541203477/', 'Your Moments · Customer Gallery', 'btn ghost small'));
+    social.append(actions);
+    document.querySelector('.contact-links').append(makeLink(tiktok, 'TikTok · @shopbloomandbow', ''));
+  })();
+</script>
 </body>
 </html>
